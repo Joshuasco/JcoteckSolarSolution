@@ -5,4 +5,4 @@ module.exports = {
       "./components/**/*.{js,ts,jsx,tsx}",
     ],
     // ...
-  }
+  };
